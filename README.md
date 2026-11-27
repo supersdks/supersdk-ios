@@ -3,7 +3,7 @@
 Binary Swift package of the SuperSDK iOS XCFramework. Published automatically by the SuperSDK
 release pipeline; every version is a tag. Do not edit this repository by hand.
 
-Latest published here: `3.0.11-SNAPSHOT`
+Latest published here: `3.0.12-SNAPSHOT`
 
 ## Add the package
 
@@ -14,7 +14,7 @@ Package.swift:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/supersdks/supersdk-ios.git", exact: "3.0.11-SNAPSHOT")
+    .package(url: "https://github.com/supersdks/supersdk-ios.git", exact: "3.0.12-SNAPSHOT")
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
@@ -27,5 +27,7 @@ targets: [
   `from: "3.0.0"` never selects a `-SNAPSHOT` tag, so pin test builds with `exact:`.
 - Requires iOS 14+. The binary is served from `cdn.supersdk.com`; SwiftPM verifies it against the
   checksum in `Package.swift`.
+- Push notifications (SuperPush) are a separate package with the same version:
+  `https://github.com/supersdks/supersdk-ios-push-firebase.git`.
 
 Documentation: https://www.superplatform.ai/ios/
