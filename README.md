@@ -3,7 +3,7 @@
 Binary Swift package of the SuperSDK iOS XCFramework. Published automatically by the SuperSDK
 release pipeline; every version is a tag. Do not edit this repository by hand.
 
-Latest published here: `3.0.15`
+Latest published here: `3.0.16`
 
 ## Add the package
 
@@ -14,7 +14,7 @@ Package.swift:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/supersdks/supersdk-ios.git", exact: "3.0.15")
+    .package(url: "https://github.com/supersdks/supersdk-ios.git", exact: "3.0.16")
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
